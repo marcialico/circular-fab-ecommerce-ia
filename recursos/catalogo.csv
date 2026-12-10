@@ -1,0 +1,4 @@
+sku;nombre;descripcion;precio_sin_iva_eur;stock_simulado;imagen;texto_alternativo
+DEMO-01;Producto de ejemplo A;Descripción por verificar;12;10;;
+DEMO-02;Producto de ejemplo B;Descripción por verificar;20;5;;
+DEMO-03;Producto de ejemplo C;Descripción por verificar;30;8;;

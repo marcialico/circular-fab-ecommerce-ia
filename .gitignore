@@ -1,0 +1,9 @@
+# No subir información privada
+.env
+.env.*
+*.pem
+*.key
+privado/
+datos-clientes/
+.DS_Store
+Thumbs.db

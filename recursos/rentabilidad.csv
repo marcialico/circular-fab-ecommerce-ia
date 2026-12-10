@@ -1,0 +1,4 @@
+escenario;ingreso_neto_eur;producto_eur;embalaje_eur;envio_asumido_eur;comision_eur;devoluciones_esperadas_eur;margen_unitario_eur;costes_fijos_eur
+base;20;8;1;3;0,70;0,30;7;70
+precio_bajo;18;8;1;3;0,70;0,30;5;70
+envio_alto;20;8;1;5;0,70;0,30;5;70
