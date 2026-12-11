@@ -1,0 +1,3 @@
+id_anuncio;sku;plataforma;url;precio_eur;idioma;estado;fecha_publicacion;ultima_revision;observaciones
+AN-DEMO-001;CL-001;Etsy;;16,90;es;borrador;;;Ejemplo ficticio sin publicar
+AN-DEMO-002;CL-002;eBay;;20;es;borrador;;;Ejemplo ficticio sin publicar

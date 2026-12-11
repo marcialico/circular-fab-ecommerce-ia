@@ -1,35 +1,36 @@
-# Comercio electrónico e inteligencia artificial
+# COMMERCE LAB
+## Laboratorio de Comercio Digital
+**Digitaliza, vende y haz crecer tu negocio.**
 
-Circular FAB de Logrosán · Programa formativo · v0.1.0
+Circular FAB de Logrosán · Programa formativo v0.2.0
 
-## Objetivo
-Aprender a convertir la presencia digital de un pequeño comercio o emprendimiento en un canal de venta medible, combinando IA, catálogo, tienda online, operaciones, marketing y fabricación digital. Se aprovechan redes sociales existentes y se priorizan herramientas gratuitas o entornos de prueba. No se requieren conocimientos técnicos previos.
+Taller práctico de iniciación para empresas, pequeños comercios, autónomos, artesanos y personas emprendedoras con conocimientos digitales básicos. Combina comercio digital, gestión comercial, fabricación digital y fidelización, con IA como recurso transversal.
 
-## Itinerario (15 horas)
+## Itinerario — 20 horas
 | Sesión | Duración | Guía | Práctica |
 |---|---:|---|---|
-| Estrategia de comercio electrónico e IA | 150 min | [Manual](sesiones/01-estrategia.md) | [Ejercicio](ejercicios/01-estrategia.md) |
-| Catálogo digital y contenidos de producto | 150 min | [Manual](sesiones/02-catalogo.md) | [Ejercicio](ejercicios/02-catalogo.md) |
-| Creación de una tienda online | 150 min | [Manual](sesiones/03-tienda.md) | [Ejercicio](ejercicios/03-tienda.md) |
-| Pagos, logística y rentabilidad | 150 min | [Manual](sesiones/04-operaciones.md) | [Ejercicio](ejercicios/04-operaciones.md) |
-| Marketing digital orientado a ventas | 150 min | [Manual](sesiones/05-marketing.md) | [Ejercicio](ejercicios/05-marketing.md) |
-| Conexión físico-digital y fabricación digital | 150 min | [Manual](sesiones/06-fisico-digital.md) | [Ejercicio](ejercicios/06-fisico-digital.md) |
+| 01. Descubre nuevas oportunidades para tu negocio | 150 min | [Manual](sesiones/01-estrategia.md) | [Ejercicio](ejercicios/01-estrategia.md) |
+| 02. Crea un catálogo profesional de tus productos | 150 min | [Manual](sesiones/02-catalogo.md) | [Ejercicio](ejercicios/02-catalogo.md) |
+| 03. Organiza y gestiona tu negocio | 150 min | [Manual](sesiones/03-inventario.md) | [Ejercicio](ejercicios/03-inventario.md) |
+| 04. Vende en Internet y accede a nuevos mercados | 150 min | [Manual](sesiones/04-marketplaces.md) | [Ejercicio](ejercicios/04-marketplaces.md) |
+| 05. Conecta con tus clientes y desarrolla tus canales de venta directa | 150 min | [Manual](sesiones/05-venta-directa.md) | [Ejercicio](ejercicios/05-venta-directa.md) |
+| 06. Packaging, etiquetado y fabricación digital | 150 min | [Manual](sesiones/06-packaging.md) | [Ejercicio](ejercicios/06-packaging.md) |
+| 07. Productos conectados y fidelización de clientes | 150 min | [Manual](sesiones/07-fidelizacion.md) | [Ejercicio](ejercicios/07-fidelizacion.md) |
+| 08. Gestiona, analiza y haz crecer tu negocio | 150 min | [Manual](sesiones/08-gestion.md) | [Ejercicio](ejercicios/08-gestion.md) |
+| **Total** | **20 h** | | |
 
-## Cómo utilizar el repositorio
-1. El formador prepara las herramientas y un entorno de demostración antes de cada sesión.
-2. Cada participante elige un caso propio o ficticio y conserva los entregables en su espacio privado.
-3. Se trabaja de forma acumulativa: estrategia → catálogo → tienda → margen → campaña → prototipo.
-4. Se evalúa mediante evidencias de aprendizaje, no mediante ventas reales.
+## Metodología
+Cada participante trabaja con un producto o negocio propio autorizado, o un caso ficticio. Se crea un catálogo portable, se selecciona una herramienta de gestión gratuita adaptada a cada perfil y se preparan canales de venta local, nacional y europea. Se fabrica un recurso comercial y se simula el ciclo de venta completo. Dos itinerarios: economía circular/reventa y empresas/producción propia.
 
-## Documentación
-- [Herramientas y pila tecnológica](herramientas/README.md)
-- [Recursos y plantillas](recursos/README.md)
+No se desarrollará Commerce LAB Manager ni ninguna plataforma propia. No se impone una aplicación única ni se exige contratar suscripciones. Las herramientas candidatas se prueban antes de cada sesión; se priorizan uso comercial permitido, facilidad, importación/exportación, privacidad y continuidad. Alojamiento, comisiones, envíos y materiales pueden tener coste. La tienda propia es opcional.
+
+## Recursos
+- [Selección de herramientas](herramientas/README.md) y [matriz de decisión](herramientas/matriz-seleccion.md)
+- [Plantillas y recursos](recursos/README.md)
+- [Fabricación digital](fabricacion/README.md)
+- [Seguimiento anual](seguimiento/README.md)
 - [Evaluación](evaluacion/README.md)
-- [Hoja de ruta](ROADMAP.md)
-- [Historial de versiones](CHANGELOG.md)
-- [Instrucciones para colaboradores y agentes](AGENTS.md)
+- [Hoja de ruta](ROADMAP.md), [historial](CHANGELOG.md) e [instrucciones](AGENTS.md)
 
-## Alcance y privacidad
-El material es público; no deben subirse datos de clientes, contraseñas, facturación real, información interna ni fotografías sin autorización. Los pagos, pedidos y campañas se simulan salvo autorización expresa del titular. Las condiciones, límites gratuitos y tarifas de terceros se comprueban antes de impartir cada sesión. La fabricación digital se realiza bajo supervisión.
-
-Esta versión recupera el esquema acordado y desarrolla guías y ejercicios iniciales. La nomenclatura concreta de archivos y la distribución de minutos son decisiones editoriales de esta versión, no acuerdos textuales recuperados. No implica una licencia de reutilización: queda pendiente su autorización institucional.
+## Privacidad y alcance
+El repositorio es público: solo ejemplos ficticios o públicos autorizados, nunca inventarios reales, credenciales, contactos, facturación o datos de participantes. El seguimiento de enlaces se realizará mediante un formulario y una hoja institucional privada, sujetos a autorización y configuración de permisos. No usar scraping ni automatizaciones no autorizadas. La publicación y las transacciones reales son opcionales y requieren autorización. Fabricación supervisada y materiales aptos para cada máquina. Licencia de reutilización pendiente de autorización institucional.

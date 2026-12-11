@@ -1,0 +1,4 @@
+id_movimiento;fecha;sku;tipo;cantidad;canal;referencia_pedido;nota
+MOV-DEMO-001;2026-12-11;CL-001;entrada;12;;;Ejemplo de carga inicial ficticia
+MOV-DEMO-002;2026-12-11;CL-002;entrada;1;;;Ejemplo de carga inicial ficticia
+MOV-DEMO-003;2026-12-11;CL-003;entrada;8;;;Ejemplo de carga inicial ficticia

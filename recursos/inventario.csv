@@ -1,0 +1,4 @@
+sku;producto;categoria;variante;estado;coste_unitario_eur;precio_objetivo_eur;stock_fisico;reservado;ubicacion;peso_g;dimensiones_cm;imagen_local;descripcion
+CL-001;Soporte de madera;Artesanía;Natural;Nuevo;3,20;14,90;12;0;A-01;120;12x8x10;;Ejemplo ficticio
+CL-002;Libro de colección;Libros;Edición A;Usado;5;20;1;0;B-02;350;20x14x2;;Ejemplo ficticio
+CL-003;Macetero;Decoración;Rojo;Nuevo;4;15;8;0;A-02;200;10x10x12;;Ejemplo ficticio

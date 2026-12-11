@@ -1,34 +1,32 @@
-# Sesión 01 — Estrategia de comercio electrónico e IA
+# Sesión 01 — Descubre nuevas oportunidades para tu negocio
 
-Duración: 150 minutos (2,5 horas, incluido descanso).
+Duración: 150 minutos (2,5 horas, incluido descanso). Nivel: iniciación.
 
 ## Objetivo
-Elegir un segmento, una propuesta de valor y un canal de venta realista.
+Identificar clientes, demanda, diferenciación y canales adecuados.
 
-## Herramientas
-Perplexity, Gemini, Claude, ChatGPT, Google Trends, NotebookLM. Utilizar opciones gratuitas o de demostración cuando estén disponibles; comprobar acceso antes de la sesión.
+## Herramientas candidatas
+Google Trends, Perplexity, ChatGPT, Gemini, Claude (candidatos).
 
-## Preparación
-- Disponer del material de la sesión anterior o de un caso ficticio equivalente.
-- Preparar cuentas y entornos de prueba sin datos confidenciales, y una alternativa manual si falla una herramienta.
-- Explicar que las respuestas de IA deben verificarse y que no se publicarán resultados sin revisión.
+## Preparación docente
+Probar las herramientas y sus condiciones gratuitas y comerciales antes de impartir la sesión. Preparar ejemplos ficticios, alternativa sin cuenta de pago y material de la sesión anterior. Evitar datos privados en servicios de IA. No exigir compras, publicaciones ni pagos reales.
 
-## Secuencia didáctica
+## Agenda
 | Minutos | Actividad |
 |---:|---|
-| 15 | Diagnóstico inicial: qué vendemos, a quién y por qué canal. |
-| 25 | Investigación de demanda, competidores y tendencias; contrastar fuentes y distinguir hipótesis de hechos. |
-| 30 | Comparar respuestas de dos IA y preparar una propuesta de valor verificable. |
+| 20 | Presentación y diagnóstico digital. |
+| 25 | Comercio local, marketplaces, redes y venta directa. |
+| 35 | Investigación de mercado con IA y contraste de fuentes. |
 | 10 | Descanso. |
-| 45 | Construir un embudo desde una red social existente hasta una compra o consulta; fijar un indicador. |
-| 25 | Presentación, revisión entre pares y ajuste. |
+| 45 | Cliente objetivo, competencia y propuesta de valor. |
+| 15 | Selección del producto y canales para el proyecto. |
 | **150** | **Total** |
 
 ## Práctica guiada
-Consultar la [ficha de ejercicio](../ejercicios/01-estrategia.md). El formador demuestra primero y después acompaña el trabajo individual o por parejas.
+[Ejercicio de la sesión](../ejercicios/01-estrategia.md).
 
-## Evidencia de aprendizaje
-Ficha de estrategia de una página, con fuentes y meta.
+## Resultado
+Ficha de estrategia comercial y diagnóstico de necesidades digitales.
 
 ## Cierre
-Verificar que el entregable cumple su finalidad, que los datos son correctos y que puede explicarse sin depender de la IA. Guardar una copia privada y registrar una mejora para la siguiente sesión.
+Verificar el entregable, registrar una mejora y conservar copia privada. Compartir únicamente evidencias acordadas para el seguimiento.

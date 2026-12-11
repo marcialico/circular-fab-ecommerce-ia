@@ -1,21 +1,21 @@
-# Ejercicio 01 — Estrategia de comercio electrónico e IA
+# Ejercicio 01 — Descubre nuevas oportunidades para tu negocio
 
 ## Reto
-Elegir un segmento, una propuesta de valor y un canal de venta realista.
+Identificar clientes, demanda, diferenciación y canales adecuados.
 
 ## Pasos
-1. Definir cliente y necesidad con evidencia pública.
-2. Comparar tres competidores sin copiar textos ni imágenes.
-3. Elegir canal y una meta medible de conversión.
+1. Elegir un producto real autorizado o un caso ficticio.
+2. Contrastar tres referencias comerciales y anotar fuentes, fecha e hipótesis.
+3. Definir cliente, propuesta de valor, canal y objetivo medible.
 
-## Prompt orientativo
-«Actúa como asistente de un pequeño comercio. Ayúdame a cumplir este objetivo: Elegir un segmento, una propuesta de valor y un canal de venta realista. Utiliza únicamente datos que te facilite o fuentes identificables. Señala hipótesis, no inventes características, costes ni resultados. Propón pasos comprobables y una lista de verificaciones.»
+## Apoyo con IA (opcional)
+«Ayúdame a identificar clientes, demanda, diferenciación y canales adecuados. Utiliza únicamente datos que te facilite o fuentes identificables. Señala hipótesis y no inventes características, costes ni resultados. Propón pasos comprobables para un principiante.»
 
 ## Entregable
-Ficha de estrategia de una página, con fuentes y meta.
+Ficha de estrategia comercial y diagnóstico de necesidades digitales.
 
-## Lista de comprobación
-- [ ] Se han completado los tres pasos.
-- [ ] Las afirmaciones y los datos están verificados o marcados como hipótesis.
-- [ ] El entregable es utilizable y se puede explicar de forma autónoma.
-- [ ] No contiene información confidencial ni material sin autorización.
+## Comprobación
+- [ ] He realizado los pasos y puedo explicar mi decisión.
+- [ ] Datos y enlaces verificados o marcados como simulación/borrador.
+- [ ] Archivo o evidencia guardados en mi espacio privado.
+- [ ] No contiene datos personales de terceros ni material sin permiso en evidencias compartidas.

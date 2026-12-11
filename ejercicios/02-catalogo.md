@@ -1,21 +1,21 @@
-# Ejercicio 02 — Catálogo digital y contenidos de producto
+# Ejercicio 02 — Crea un catálogo profesional de tus productos
 
 ## Reto
-Preparar fichas y fotografías coherentes, accesibles y listas para publicar.
+Crear fichas comerciales fiables y reutilizables.
 
 ## Pasos
-1. Fotografiar o utilizar imágenes propias autorizadas.
-2. Redactar título, descripción, características, precio y texto alternativo de tres productos.
-3. Comprobar que la IA no inventa propiedades ni modifica de forma engañosa el producto.
+1. Fotografiar tres referencias o usar imágenes propias autorizadas.
+2. Completar título, descripción, precio, peso, medidas, estado y características verificadas.
+3. Exportar la información y conservar las imágenes originales; revisar la traducción.
 
-## Prompt orientativo
-«Actúa como asistente de un pequeño comercio. Ayúdame a cumplir este objetivo: Preparar fichas y fotografías coherentes, accesibles y listas para publicar. Utiliza únicamente datos que te facilite o fuentes identificables. Señala hipótesis, no inventes características, costes ni resultados. Propón pasos comprobables y una lista de verificaciones.»
+## Apoyo con IA (opcional)
+«Ayúdame a crear fichas comerciales fiables y reutilizables. Utiliza únicamente datos que te facilite o fuentes identificables. Señala hipótesis y no inventes características, costes ni resultados. Propón pasos comprobables para un principiante.»
 
 ## Entregable
-Catálogo de tres referencias con imágenes y fichas verificadas.
+Tres fichas profesionales y fotografías reutilizables.
 
-## Lista de comprobación
-- [ ] Se han completado los tres pasos.
-- [ ] Las afirmaciones y los datos están verificados o marcados como hipótesis.
-- [ ] El entregable es utilizable y se puede explicar de forma autónoma.
-- [ ] No contiene información confidencial ni material sin autorización.
+## Comprobación
+- [ ] He realizado los pasos y puedo explicar mi decisión.
+- [ ] Datos y enlaces verificados o marcados como simulación/borrador.
+- [ ] Archivo o evidencia guardados en mi espacio privado.
+- [ ] No contiene datos personales de terceros ni material sin permiso en evidencias compartidas.
